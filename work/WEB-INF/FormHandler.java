@@ -1,4 +1,4 @@
-package com.example;
+ package com.example;
 
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.*;
@@ -15,8 +15,8 @@ public class FormHandler {
 
     // --- CONFIGURATION ---
     // Use your 16-character Google App Password (no spaces)
-    private final String SMTP_USER = "pallavsharma430@gmail.com"; 
-    private final String APP_PASSWORD = "qrqa mxbs jkam kdlz"; 
+    private final String SMTP_USER = "enetr email"; 
+    private final String APP_PASSWORD = "enter password"; 
     private final String FILE_PATH = "D:\\Study\\tomcat\\webapps\\work\\submissions.txt";
 
     @POST
@@ -93,3 +93,4 @@ public class FormHandler {
         }
     }
 }
+
