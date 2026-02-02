@@ -1,0 +1,21 @@
+import jakarta.ws.rs.Consumes;
+import jakarta.ws.rs.POST;
+import jakarta.ws.rs.Path;
+import jakarta.ws.rs.Produces;
+import jakarta.ws.rs.core.MediaType;
+import jakarta.ws.rs.core.Response;
+
+@Path("/submit")
+public class FormResource {
+
+    @POST
+    @Consumes(MediaType.APPLICATION_JSON)
+    @Produces(MediaType.APPLICATION_JSON)
+    public Response handleForm(User data) {
+        // Business logic: Save to database or log data
+        System.out.println("Received: " + data.getName());
+        
+        String result = "{\"status\": \"Success\", \"message\": \"Received " + data.getName() + "\"}";
+        return Response.status(200).entity(result).build();
+    }
+}

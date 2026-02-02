@@ -1,0 +1,15 @@
+Tomcat:
+Tomcat setup:
+Admin
+Tomcat@123
+
+CMD Commands
+Cloud URL
+.\cloudflared.exe tunnel --url http://localhost:8080
+
+Update class (Move to folder)
+javac -cp "..\..\..\lib\*;lib\*" -d classes FormHandler.java
+
+For User data logs (Move to folder)
+catalina.bat run
+
